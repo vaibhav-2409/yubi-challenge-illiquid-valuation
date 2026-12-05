@@ -1,0 +1,7 @@
+# Fully pinned runtime dependencies for total build reproducibility.
+# Python is pinned to 3.12.* via the Docker base image and pyproject.
+numpy==1.26.4
+scipy==1.13.1
+
+# Dev / test (installed in the test stage of the Dockerfile)
+pytest==8.3.4

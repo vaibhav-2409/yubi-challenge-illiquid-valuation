@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubivaluation"
+version = "1.0.0"
+description = "Inference engine for pricing illiquid fixed-income instruments with rigorous uncertainty calibration"
+readme = "README.md"
+requires-python = "==3.12.*"
+license = { text = "MIT" }
+authors = [{ name = "Vaibhav Sharma" }]
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.4",
+]
+
+[project.scripts]
+yubivaluation = "yubivaluation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
