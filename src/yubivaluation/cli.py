@@ -21,15 +21,41 @@ import numpy as np
 from .calibration import calibration_report
 from .data import generate_dataset
 from .inference import IlliquidValuationEngine
+from .io import load_instruments
+
+
+class _Panel:
+    """Uniform view over synthetic or file-loaded instrument universes."""
+
+    def __init__(self, benchmark_bonds, benchmark_prices, liquid_bonds,
+                 liquid_prices, illiquid_bonds, illiquid_true_prices):
+        self.benchmark_bonds = benchmark_bonds
+        self.benchmark_prices = benchmark_prices
+        self.liquid_bonds = liquid_bonds
+        self.liquid_prices = liquid_prices
+        self.illiquid_bonds = illiquid_bonds
+        self.illiquid_true_prices = illiquid_true_prices
+
+
+def _load_panel(args: argparse.Namespace) -> _Panel:
+    if args.input:
+        li = load_instruments(args.input)
+        return _Panel(
+            li.benchmark_bonds, li.benchmark_prices, li.liquid_bonds,
+            li.liquid_prices, li.illiquid_bonds, li.illiquid_true_prices,
+        )
+    ds = generate_dataset(
+        seed=args.seed, n_liquid=args.n_liquid, n_illiquid=args.n_illiquid
+    )
+    return _Panel(
+        ds.benchmark_bonds, ds.benchmark_prices, ds.liquid_bonds,
+        ds.liquid_prices, ds.illiquid_bonds, ds.illiquid_true_prices,
+    )
 
 
 def _run_price(args: argparse.Namespace) -> int:
     t0 = time.perf_counter()
-    ds = generate_dataset(
-        seed=args.seed,
-        n_liquid=args.n_liquid,
-        n_illiquid=args.n_illiquid,
-    )
+    ds = _load_panel(args)
 
     engine = IlliquidValuationEngine(alpha=args.alpha, n_mc=args.n_mc, seed=args.seed)
     engine.fit(
@@ -48,8 +74,12 @@ def _run_price(args: argparse.Namespace) -> int:
     conf_lo = np.array([r.conformal_low for r in results])
     conf_hi = np.array([r.conformal_high for r in results])
 
-    report = calibration_report(
-        y, mu, sigma, cred_lo, cred_hi, conf_lo, conf_hi, 1.0 - args.alpha
+    report = (
+        calibration_report(
+            y, mu, sigma, cred_lo, cred_hi, conf_lo, conf_hi, 1.0 - args.alpha
+        )
+        if y is not None
+        else None
     )
     elapsed = time.perf_counter() - t0
 
@@ -89,18 +119,25 @@ def _print_summary(results, ds, report, elapsed, args) -> None:
     )
     print(f" end-to-end runtime: {elapsed:.2f}s")
     print("-" * 78)
+    has_truth = ds.illiquid_true_prices is not None
+    trues = ds.illiquid_true_prices if has_truth else [float("nan")] * len(results)
     print(" Sample valuations (first 8 illiquid bonds):")
     print(
         f"   {'mat':>5} {'cpn':>6} {'rtg':>3} {'true':>9} {'est':>9} "
         f"{'±std':>7} {'spread_bps':>10} {'conf[lo,hi]':>18}"
     )
-    for r, true_px in list(zip(results, ds.illiquid_true_prices))[:8]:
+    for r, true_px in list(zip(results, trues))[:8]:
         print(
             f"   {r.bond.maturity:5.1f} {r.bond.coupon_rate:6.3f} {r.bond.rating:3d} "
             f"{true_px:9.3f} {r.price:9.3f} {r.price_std:7.3f} "
             f"{r.spread_bps:10.1f} [{r.conformal_low:8.3f},{r.conformal_high:8.3f}]"
         )
     print("-" * 78)
+    if report is None:
+        print(" No ground-truth prices supplied; calibration report skipped.")
+        print(" (Provide 'true_price' for all illiquid_bonds to enable scoring.)")
+        print("=" * 78)
+        return
     lvl = report["nominal_level"]
     print(" Out-of-sample uncertainty calibration (vs hidden fair values):")
     print(f"   point RMSE / MAE / bias     : "
@@ -130,6 +167,13 @@ def build_parser() -> argparse.ArgumentParser:
     pr.add_argument("--n-liquid", dest="n_liquid", type=int, default=140)
     pr.add_argument("--n-illiquid", dest="n_illiquid", type=int, default=60)
     pr.add_argument("--n-mc", dest="n_mc", type=int, default=4000)
+    pr.add_argument(
+        "--input",
+        type=str,
+        default=None,
+        help="path to a JSON instrument universe (see yubivaluation.io). "
+        "If omitted, a deterministic synthetic sample universe is generated.",
+    )
     pr.add_argument("--output", type=str, default="artifacts/valuation_report.json")
     pr.set_defaults(func=_run_price)
     return p

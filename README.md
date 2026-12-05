@@ -47,6 +47,21 @@ python -m yubivaluation.cli price --seed 7 --alpha 0.10 --n-illiquid 60 \
 `--alpha 0.10` ⇒ 90% intervals. A full JSON report (fitted curve, conformal
 quantile, per-bond valuations, calibration metrics) is written to `artifacts/`.
 
+### Running on your own / out-of-sample data
+
+The default run self-generates a deterministic sample universe, but the engine
+also accepts an external instrument file so it can be executed against unseen
+evaluation data with **no code changes**:
+
+```bash
+python -m yubivaluation.cli price --input examples/sample_instruments.json \
+    --alpha 0.10 --output artifacts/file_report.json
+```
+
+The JSON schema (benchmarks, liquid comparables, illiquid targets; optional
+`true_price` for scoring) is documented in `src/yubivaluation/io.py`, and a
+ready-to-run example lives at `examples/sample_instruments.json`.
+
 ---
 
 ## Architectural execution flow
@@ -112,8 +127,11 @@ yubi-challenge-illiquid-valuation/
 │   ├── inference.py       # end-to-end valuation engine
 │   ├── calibration.py     # coverage / PIT / CRPS / pinball diagnostics
 │   ├── data.py            # synthetic latent-process market generator
+│   ├── io.py              # JSON instrument ingestion (external/out-of-sample)
 │   └── cli.py             # one-command runner
-└── tests/                 # unit, edge-case & invariant suite (33 tests)
+├── examples/
+│   └── sample_instruments.json   # runnable sample evaluation universe
+└── tests/                 # unit, edge-case & invariant suite (36 tests)
 ```
 
 ## Representative output

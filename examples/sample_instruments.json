@@ -1,0 +1,584 @@
+{
+  "benchmark_bonds": [
+    {
+      "maturity": 0.5,
+      "coupon_rate": 0.0222,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 99.91799054527321
+    },
+    {
+      "maturity": 3.1818181818181817,
+      "coupon_rate": 0.0305,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 100.01194046629318
+    },
+    {
+      "maturity": 5.863636363636363,
+      "coupon_rate": 0.0353,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 100.06034863901795
+    },
+    {
+      "maturity": 8.545454545454545,
+      "coupon_rate": 0.0335,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 99.08664969178348
+    },
+    {
+      "maturity": 11.227272727272727,
+      "coupon_rate": 0.0385,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 102.37594620159513
+    },
+    {
+      "maturity": 13.909090909090908,
+      "coupon_rate": 0.0381,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 101.40770080334673
+    },
+    {
+      "maturity": 16.59090909090909,
+      "coupon_rate": 0.0353,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 99.21047857547343
+    },
+    {
+      "maturity": 19.272727272727273,
+      "coupon_rate": 0.0332,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 95.47138457002134
+    },
+    {
+      "maturity": 21.954545454545453,
+      "coupon_rate": 0.0392,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 103.50758714335089
+    },
+    {
+      "maturity": 24.636363636363633,
+      "coupon_rate": 0.0352,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 98.53389687787703
+    },
+    {
+      "maturity": 27.318181818181817,
+      "coupon_rate": 0.0362,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 99.5796380173462
+    },
+    {
+      "maturity": 30.0,
+      "coupon_rate": 0.0368,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 0,
+      "sector": 0,
+      "price": 100.04803948951512
+    }
+  ],
+  "liquid_bonds": [
+    {
+      "maturity": 14.27202460426309,
+      "coupon_rate": 0.051,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 2,
+      "price": 113.42088450162956
+    },
+    {
+      "maturity": 2.3562141866728625,
+      "coupon_rate": 0.0432,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 0,
+      "price": 101.5752685014609
+    },
+    {
+      "maturity": 14.120171978319275,
+      "coupon_rate": 0.0602,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 2,
+      "price": 124.36392235455722
+    },
+    {
+      "maturity": 5.486441126343493,
+      "coupon_rate": 0.0424,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 2,
+      "price": 91.04367094362216
+    },
+    {
+      "maturity": 9.043628412024216,
+      "coupon_rate": 0.0577,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 2,
+      "price": 105.78945575198436
+    },
+    {
+      "maturity": 6.330996498806233,
+      "coupon_rate": 0.0453,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 1,
+      "price": 100.65299569685453
+    },
+    {
+      "maturity": 7.044775225467244,
+      "coupon_rate": 0.0385,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 2,
+      "price": 78.55850252854502
+    },
+    {
+      "maturity": 10.941065617676768,
+      "coupon_rate": 0.0477,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 1,
+      "price": 92.8830792466783
+    },
+    {
+      "maturity": 12.500254507769476,
+      "coupon_rate": 0.0416,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 1,
+      "price": 92.43983666294788
+    },
+    {
+      "maturity": 10.318138937305372,
+      "coupon_rate": 0.0374,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 0,
+      "price": 87.70944924188716
+    },
+    {
+      "maturity": 19.930340063255603,
+      "coupon_rate": 0.0528,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 1,
+      "price": 76.3012887361905
+    },
+    {
+      "maturity": 8.017690687522421,
+      "coupon_rate": 0.0503,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 1,
+      "price": 107.47545624087341
+    },
+    {
+      "maturity": 13.816421717146286,
+      "coupon_rate": 0.044,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 2,
+      "price": 101.11484006253329
+    },
+    {
+      "maturity": 16.091120493594204,
+      "coupon_rate": 0.0613,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 1,
+      "price": 89.82333586514365
+    },
+    {
+      "maturity": 18.45297339127518,
+      "coupon_rate": 0.0531,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 3,
+      "price": 60.90339475263361
+    },
+    {
+      "maturity": 15.561738569863325,
+      "coupon_rate": 0.0591,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 2,
+      "price": 124.66816098470001
+    },
+    {
+      "maturity": 10.78831047900686,
+      "coupon_rate": 0.0432,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 0,
+      "price": 103.03256592508397
+    },
+    {
+      "maturity": 7.8977131207733775,
+      "coupon_rate": 0.0644,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 1,
+      "price": 88.14724519461286
+    },
+    {
+      "maturity": 12.924355456936022,
+      "coupon_rate": 0.0465,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 2,
+      "price": 103.76845590417196
+    },
+    {
+      "maturity": 14.290138135685497,
+      "coupon_rate": 0.0484,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 0,
+      "price": 83.36558106924677
+    },
+    {
+      "maturity": 7.660687806398721,
+      "coupon_rate": 0.0619,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 0,
+      "price": 115.37827965626829
+    },
+    {
+      "maturity": 18.328212218218106,
+      "coupon_rate": 0.0415,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 0,
+      "price": 95.92597045644379
+    },
+    {
+      "maturity": 19.485306207189193,
+      "coupon_rate": 0.0562,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 3,
+      "price": 112.74748584300004
+    },
+    {
+      "maturity": 11.456522779010676,
+      "coupon_rate": 0.0659,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 1,
+      "price": 110.21691311271091
+    },
+    {
+      "maturity": 4.347398792616669,
+      "coupon_rate": 0.0543,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 3,
+      "price": 91.17112178372176
+    },
+    {
+      "maturity": 12.75043400709232,
+      "coupon_rate": 0.0397,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 0,
+      "price": 101.34142110776658
+    },
+    {
+      "maturity": 5.160911262035563,
+      "coupon_rate": 0.0421,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 0,
+      "price": 101.39379656961184
+    },
+    {
+      "maturity": 17.452497841337788,
+      "coupon_rate": 0.0422,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 3,
+      "price": 66.73346739704253
+    },
+    {
+      "maturity": 6.662202879131397,
+      "coupon_rate": 0.044,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 3,
+      "price": 102.77898388240972
+    },
+    {
+      "maturity": 11.351676835280953,
+      "coupon_rate": 0.0642,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 0,
+      "price": 99.42139702664382
+    },
+    {
+      "maturity": 5.724636927944306,
+      "coupon_rate": 0.0651,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 0,
+      "price": 94.5823969993132
+    },
+    {
+      "maturity": 11.149701243980537,
+      "coupon_rate": 0.0412,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 1,
+      "price": 67.38563153064077
+    },
+    {
+      "maturity": 17.697641564892166,
+      "coupon_rate": 0.0458,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 1,
+      "price": 95.28694612451149
+    },
+    {
+      "maturity": 8.512621126897033,
+      "coupon_rate": 0.0512,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 1,
+      "price": 107.74947410590009
+    },
+    {
+      "maturity": 12.963227050646285,
+      "coupon_rate": 0.0617,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 1,
+      "price": 112.38368998030698
+    },
+    {
+      "maturity": 15.833785713721609,
+      "coupon_rate": 0.0631,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 3,
+      "price": 105.60575488426392
+    },
+    {
+      "maturity": 2.567723501274936,
+      "coupon_rate": 0.0613,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 2,
+      "price": 106.43182609952022
+    },
+    {
+      "maturity": 10.31484582043476,
+      "coupon_rate": 0.0557,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 3,
+      "price": 104.90747802910387
+    },
+    {
+      "maturity": 15.313932711093521,
+      "coupon_rate": 0.0603,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 2,
+      "price": 92.45942809410644
+    },
+    {
+      "maturity": 15.169704544341473,
+      "coupon_rate": 0.045,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 1,
+      "price": 77.81592137456893
+    }
+  ],
+  "illiquid_bonds": [
+    {
+      "maturity": 10.357845767124365,
+      "coupon_rate": 0.0492,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 3,
+      "true_price": 72.88944349840835
+    },
+    {
+      "maturity": 14.22556973904267,
+      "coupon_rate": 0.0457,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 1,
+      "true_price": 100.45876923383994
+    },
+    {
+      "maturity": 14.050657238807842,
+      "coupon_rate": 0.0577,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 1,
+      "true_price": 104.47343159455336
+    },
+    {
+      "maturity": 11.824264882584277,
+      "coupon_rate": 0.0598,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 3,
+      "true_price": 90.65044740125492
+    },
+    {
+      "maturity": 17.950506395561213,
+      "coupon_rate": 0.0612,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 0,
+      "true_price": 105.25384066361549
+    },
+    {
+      "maturity": 2.1747298270094255,
+      "coupon_rate": 0.0316,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 0,
+      "true_price": 99.9152640809915
+    },
+    {
+      "maturity": 17.093839211421372,
+      "coupon_rate": 0.0601,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 1,
+      "sector": 2,
+      "true_price": 125.17657309318002
+    },
+    {
+      "maturity": 13.567000552431809,
+      "coupon_rate": 0.043,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 4,
+      "sector": 2,
+      "true_price": 79.1521444378241
+    },
+    {
+      "maturity": 2.6993147924242606,
+      "coupon_rate": 0.0403,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 1,
+      "true_price": 99.92459300135994
+    },
+    {
+      "maturity": 17.543137696857304,
+      "coupon_rate": 0.0652,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 3,
+      "sector": 0,
+      "true_price": 113.90867859133114
+    },
+    {
+      "maturity": 18.665709315084626,
+      "coupon_rate": 0.0496,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 5,
+      "sector": 1,
+      "true_price": 59.85335019716458
+    },
+    {
+      "maturity": 18.086321945873866,
+      "coupon_rate": 0.0495,
+      "frequency": 2,
+      "face": 100.0,
+      "rating": 2,
+      "sector": 0,
+      "true_price": 102.08367420412709
+    }
+  ]
+}
